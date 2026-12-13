@@ -1,0 +1,18 @@
+﻿* 2d0704e Revisar el pie de p├ígina, closes #1
+*   d6b4748 Resolver conflicto del correo
+|\  
+| * 6553e88 Update contact email address in contacto.html
+* | cbe233a Cambiar direccion en contactos
+|/  
+*   29e6534 Resolver el conflicto del eslogan
+|\  
+| * ddb8f02 Cambiar el eslogan en la rama
+* | c2f7270 Cambiar el eslogan en main
+|/  
+*   62e6fa5 Merge pull request #1 from cristianverdun-crypto/novedades
+|\  
+| * 0b42a88 A├▒adir la proxima pelicula
+|/  
+* 6c253fd A├▒adir mi pel├¡cula
+* 5b8f23b A├▒adir README
+* 9179218 Commit inicial 1406
